@@ -34,6 +34,7 @@
 <link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
 <link rel="stylesheet" href="assets/layout/layout.css">
 <link rel="stylesheet" href="assets/icons/icon.css">
+<link rel="stylesheet" href="assets/interactive.css">
 <style>
 /* Host Grotesk, self-hosted (assets/fonts, SIL OFL 1.1): the sandbox cannot reach Google Fonts. */
 @font-face { font-family: "Host Grotesk"; font-style: normal; font-weight: 300 800; font-display: swap;
@@ -258,31 +259,37 @@ main > section#solutions { min-height: 0; }
           <svg class="service-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18h12a4 4 0 0 0 .3-8A6.5 6.5 0 0 0 6 11a3.5 3.5 0 0 0 0 7Z"/></svg>
           <h3>Cloud Solutions</h3>
           <p>Cloud infrastructure sized to your workload, set up for high availability and performance.</p>
+          <a class="service-more" href="solutions.html#cloud-solutions">Explore service <span aria-hidden="true"> &nbsp;↗</span></a>
         </article>
         <article class="card span-4">
           <svg class="service-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h13m-3-3 3 3-3 3M20 16H7m3-3-3 3 3 3"/></svg>
           <h3>Migration Services</h3>
           <p>Your data and applications moved to the cloud or a new platform, with the cutover planned around your working hours.</p>
+          <a class="service-more" href="solutions.html#migration-services">Explore service <span aria-hidden="true"> &nbsp;↗</span></a>
         </article>
         <article class="card span-4">
           <svg class="service-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="6" rx="2"/><rect x="4" y="13" width="16" height="6" rx="2"/><path d="M8 8h.01M8 16h.01"/></svg>
           <h3>Managed Services</h3>
           <p>We run your IT infrastructure: monitoring, maintenance and support, every day.</p>
+          <a class="service-more" href="solutions.html#managed-services">Explore service <span aria-hidden="true"> &nbsp;↗</span></a>
         </article>
         <article class="card span-4">
           <svg class="service-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5c0 4.5 3 7.8 7 10 4-2.2 7-5.5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
           <h3>Security Service Management</h3>
           <p>Protection for your whole IT environment, from policy to the response when something goes wrong.</p>
+          <a class="service-more" href="solutions.html#security-service-management">Explore service <span aria-hidden="true"> &nbsp;↗</span></a>
         </article>
         <article class="card span-4">
           <svg class="service-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2M12 4v1M12 19v1"/></svg>
           <h3>IT Consultancy</h3>
           <p>Advice on technology strategy, system integration, cloud adoption and infrastructure management.</p>
+          <a class="service-more" href="solutions.html#it-consultancy">Explore service <span aria-hidden="true"> &nbsp;↗</span></a>
         </article>
         <article class="card span-4">
           <svg class="service-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-5 9 5-9 5-9-5Zm4 3v4c3 3 7 3 10 0v-4M21 9v6"/></svg>
           <h3>IT Training</h3>
           <p>Courses and workshops in cloud computing, cybersecurity and software development for your team.</p>
+          <a class="service-more" href="solutions.html#it-training">Explore service <span aria-hidden="true"> &nbsp;↗</span></a>
         </article>
       </div>
     </div>
@@ -295,7 +302,7 @@ main > section#solutions { min-height: 0; }
         <div class="section-head">
           <h2 id="security-h">Five security services, from the audit to the firewall</h2>
           <p>Run by our own team, from the first scan to the firewall rule.</p>
-          <img class="security-image" src="assets/img/server-room-small.jpg" alt="" loading="lazy" width="800" height="447">
+          <img class="security-image" src="assets/img/security-abstract.jpg" alt="" loading="lazy" width="1568" height="665">
         </div>
       </div>
       <ul class="rows span-6 start-7">
@@ -315,20 +322,27 @@ main > section#solutions { min-height: 0; }
         <h2 id="products-h">Products we license and support</h2>
         <p>Eleven software and cloud products from the vendors your teams already use, with licensing advice and deployment included.</p>
       </div>
-      <div class="grid">
+      <div class="product-filters" data-product-filters hidden role="group" aria-label="Filter products">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="cloud" aria-pressed="false">Cloud</button>
+        <button type="button" data-filter="productivity" aria-pressed="false">Productivity</button>
+        <button type="button" data-filter="design" aria-pressed="false">Design</button>
+        <button type="button" data-filter="security" aria-pressed="false">Security</button>
+      </div><p class="sr-only" data-filter-status role="status" aria-live="polite"></p>
+            <div class="grid">
         <div class="product-list span-12">
           <div class="tiles">
-            <div><span class="ic-tile ic-tile--72"><img loading="lazy" class="ic ic-40" src="assets/icons/azure.svg" alt="Microsoft Azure" width="40" height="38"></span><p class="t-label">Microsoft Azure</p></div>
-            <div><span class="ic-tile ic-tile--72"><img loading="lazy" class="ic ic-40 ic-land" src="assets/icons/aws.svg" alt="Amazon Web Services" width="40" height="24"></span><p class="t-label">Amazon Web Services</p></div>
-            <div><span class="ic-tile ic-tile--72"><img loading="lazy" class="ic ic-40" src="assets/icons/microsoft-icon.svg" alt="Microsoft 365" width="40" height="40"></span><p class="t-label">Microsoft 365</p></div>
-            <div><span class="ic-tile ic-tile--72"><img loading="lazy" class="ic ic-40" src="assets/icons/adobe-icon.svg" alt="Adobe Creative Cloud" width="40" height="35"></span><p class="t-label">Adobe Creative Cloud</p></div>
-            <div><span class="ic-tile ic-tile--72"><img loading="lazy" class="ic ic-40" src="assets/icons/tally.svg" alt="Tally ERP.9" width="40" height="40"></span><p class="t-label">Tally ERP.9</p></div>
-            <div><span class="ic-tile ic-tile--72"><img loading="lazy" class="ic ic-40 ic-tall ic-ink" src="assets/icons/coreldraw.svg" alt="CorelDRAW Graphics Suite X7" width="29" height="40"></span><p class="t-label">CorelDRAW Graphics Suite X7</p></div>
-            <div><span class="ic-tile ic-tile--72"><img loading="lazy" class="ic ic-40" src="assets/icons/sophos.svg" alt="Sophos Cyberoam" width="40" height="40"></span><p class="t-label">Sophos Cyberoam</p></div>
-            <div><span class="ic-tile ic-tile--72"><img loading="lazy" class="ic ic-40 ic-land" src="assets/icons/fortinet.svg" alt="Fortinet" width="40" height="29"></span><p class="t-label">Fortinet</p></div>
-            <div><span class="ic-tile ic-tile--72"><img loading="lazy" class="ic ic-40" src="assets/icons/autocad.svg" alt="AutoCAD" width="40" height="37"></span><p class="t-label">AutoCAD</p></div>
-            <div><span class="ic-tile ic-tile--72"><img loading="lazy" class="ic ic-40" src="assets/icons/google-icon.svg" alt="Google Workspace" width="39" height="40"></span><p class="t-label">Google Workspace</p></div>
-            <div><span class="ic-tile ic-tile--72"><img loading="lazy" class="ic ic-40" src="assets/icons/hr-solutions.svg" alt="HR Solutions" width="40" height="40"></span><p class="t-label">HR Solutions</p></div>
+            <div data-category="cloud"><span class="ic-tile ic-tile--72"><img loading="lazy" class="ic ic-40" src="assets/icons/azure.svg" alt="Microsoft Azure" width="40" height="38"></span><p class="t-label">Microsoft Azure</p></div>
+            <div data-category="cloud"><span class="ic-tile ic-tile--72"><img loading="lazy" class="ic ic-40 ic-land" src="assets/icons/aws.svg" alt="Amazon Web Services" width="40" height="24"></span><p class="t-label">Amazon Web Services</p></div>
+            <div data-category="productivity"><span class="ic-tile ic-tile--72"><img loading="lazy" class="ic ic-40" src="assets/icons/microsoft-icon.svg" alt="Microsoft 365" width="40" height="40"></span><p class="t-label">Microsoft 365</p></div>
+            <div data-category="design"><span class="ic-tile ic-tile--72"><img loading="lazy" class="ic ic-40" src="assets/icons/adobe-icon.svg" alt="Adobe Creative Cloud" width="40" height="35"></span><p class="t-label">Adobe Creative Cloud</p></div>
+            <div data-category="productivity"><span class="ic-tile ic-tile--72"><img loading="lazy" class="ic ic-40" src="assets/icons/tally.svg" alt="Tally ERP.9" width="40" height="40"></span><p class="t-label">Tally ERP.9</p></div>
+            <div data-category="design"><span class="ic-tile ic-tile--72"><img loading="lazy" class="ic ic-40 ic-tall ic-ink" src="assets/icons/coreldraw.svg" alt="CorelDRAW Graphics Suite X7" width="29" height="40"></span><p class="t-label">CorelDRAW Graphics Suite X7</p></div>
+            <div data-category="security"><span class="ic-tile ic-tile--72"><img loading="lazy" class="ic ic-40" src="assets/icons/sophos.svg" alt="Sophos Cyberoam" width="40" height="40"></span><p class="t-label">Sophos Cyberoam</p></div>
+            <div data-category="security"><span class="ic-tile ic-tile--72"><img loading="lazy" class="ic ic-40 ic-land" src="assets/icons/fortinet.svg" alt="Fortinet" width="40" height="29"></span><p class="t-label">Fortinet</p></div>
+            <div data-category="design"><span class="ic-tile ic-tile--72"><img loading="lazy" class="ic ic-40" src="assets/icons/autocad.svg" alt="AutoCAD" width="40" height="37"></span><p class="t-label">AutoCAD</p></div>
+            <div data-category="productivity"><span class="ic-tile ic-tile--72"><img loading="lazy" class="ic ic-40" src="assets/icons/google-icon.svg" alt="Google Workspace" width="39" height="40"></span><p class="t-label">Google Workspace</p></div>
+            <div data-category="productivity"><span class="ic-tile ic-tile--72"><img loading="lazy" class="ic ic-40" src="assets/icons/hr-solutions.svg" alt="HR Solutions" width="40" height="40"></span><p class="t-label">HR Solutions</p></div>
           </div>
         </div>
       </div>
@@ -435,6 +449,7 @@ main > section#solutions { min-height: 0; }
       </div>
       <div class="frame span-6 start-7">
         <form class="form" action="mailto:sales@saminfosystems.com" method="post" enctype="text/plain" data-endpoint=""  novalidate>
+          <div class="enquiry-trap" aria-hidden="true"><label for="website-field">Website</label><input id="website-field" name="website" type="text" tabindex="-1" autocomplete="off"></div>
           <div class="field"><label for="f-name">Name</label>
             <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-err">
             <p class="field__error" id="f-name-err" hidden>Write your name.</p></div>
@@ -508,6 +523,7 @@ if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-mot
   document.querySelectorAll('main > section:not(.hero) .section-head, #solutions .grid, #products .tiles, #reviews .wrap > .grid').forEach(el => observer.observe(el));
 }
 </script>
+<script type="module" src="assets/interactive.js"></script>
 <script type="module" src="assets/system.js"></script>
 <script type="module" src="assets/motion/motion.js"></script>
 <script type="module" src="assets/layout/layout.js"></script>
