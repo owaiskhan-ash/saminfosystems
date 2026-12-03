@@ -1,0 +1,270 @@
+<!doctype html>
+<!-- type: service. deal: hero statement, nav nav-centre, close close-type, footer footer-dark, rhythm surface-pairs
+     (security + products on .ground-surface), buttons block, mark arc (the client's own logo stands in for it).
+     moments: word-highlight (#about). -->
+<html lang="en" data-type="service" data-radius="soft" data-buttons="block" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>IT Solutions | Sam Infosystems</title>
+<meta name="description" content="Explore cloud solutions, migration, managed services, security management, IT consultancy and training from Sam Infosystems.">
+<link rel="canonical" href="https://sam.justsimpleapps.online/solutions.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sam Infosystems">
+<meta property="og:url" content="https://sam.justsimpleapps.online/solutions.html">
+<meta property="og:title" content="IT Solutions | Sam Infosystems">
+<meta property="og:description" content="Explore cloud solutions, migration, managed services, security management, IT consultancy and training from Sam Infosystems.">
+<meta property="og:image" content="https://sam.justsimpleapps.online/assets/img/social-share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sam Infosystems — Software, Cloud, Security, with an illustration of cloud infrastructure">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="IT Solutions | Sam Infosystems">
+<meta name="twitter:description" content="Explore cloud solutions, migration, managed services, security management, IT consultancy and training from Sam Infosystems.">
+<meta name="twitter:image" content="https://sam.justsimpleapps.online/assets/img/social-share.jpg">
+<meta name="twitter:image:alt" content="Sam Infosystems — Software, Cloud, Security, with an illustration of cloud infrastructure">
+<link rel="icon" href="favicon.png" type="image/png">
+<meta name="theme-color" content="#dfdedb">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<link rel="preload" href="assets/fonts/host-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<style>
+/* Host Grotesk, self-hosted (assets/fonts, SIL OFL 1.1): the sandbox cannot reach Google Fonts. */
+@font-face { font-family: "Host Grotesk"; font-style: normal; font-weight: 300 800; font-display: swap;
+             src: url("assets/fonts/host-grotesk-latin-wght-normal.woff2") format("woff2"); }
+:root {
+  --p-bg: #dfdedb; --p-surface: #d3d2ce; --p-ink: #26251e; --p-muted: #5a5850;
+  --p-accent: #2456d6; --p-accent-ink: #ffffff; --p-action: #2456d6; --p-action-ink: #ffffff;
+  --p-inv-bg: #26251e; --p-inv-surface: #313029; --p-inv-ink: #dfdedb; --p-inv-muted: #9e9d99;
+  --p-inv-accent: #dfdedb; --p-inv-accent-ink: #26251e; --p-inv-action: #dfdedb; --p-inv-action-ink: #26251e;
+  --font-display: "Host Grotesk", system-ui, sans-serif; --font-text: "Host Grotesk", system-ui, sans-serif;
+  --display-weight: 400; --display-tracking: -0.035em; --display-tracking-xl: -0.04em;
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/word-highlight/moment.js">
+<style>
+/* the product tiles (integrations-grid, big grid): six across on a desktop, four on a tablet and a phone */
+#products .tiles { width: 100%; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); column-gap: var(--s-6); row-gap: var(--s-7); }
+#products .tiles > div { display: grid; justify-items: start; gap: var(--s-3); }
+@media (max-width: 1279px) { #products .tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (max-width: 639px) { #products .tiles { column-gap: var(--s-4); row-gap: var(--s-6); } #products .ic-tile { --tile: 64px; } }
+
+/* Page-specific layout and illustrations */
+.brand-mark { display: inline-grid; place-items: center; flex: none; width: 30px; height: 30px; border-radius: 50%; background: var(--action); color: white; font-size: 18px; font-weight: 600; }
+.service-icon, .section-icon { width: 32px; height: 32px; color: var(--accent); flex: none; }
+.service-icon { margin-bottom: 16px; }
+.section-icon { margin-bottom: 16px; }
+.security-image { display: block; width: 100%; height: clamp(180px, 24vh, 270px); object-fit: cover; border-radius: var(--r-lg); margin-top: 32px; }
+#solutions .grid { flex: 1; }
+#solutions .card { display: flex; flex-direction: column; }
+#products .product-list { width: 100%; }
+#products .tiles { flex: 1; }
+#products .tiles > div { padding: 18px 0; border-top: 1px solid var(--line); }
+#reviews .wrap { gap: 32px; }
+#reviews .group .grid { align-items: start; }
+#reviews .wrap > .grid { flex: 1; }
+.review-stars { color: var(--accent); font-size: 24px; letter-spacing: .12em; }
+#offer .frame { align-self: stretch; display: flex; align-items: center; min-height: 500px; }
+#offer .frame .form { width: 100%; }
+#quote .frame { align-self: start; }
+footer.closing { height: auto; min-height: 100svh; }
+footer.closing > .wrap { height: auto; grid-template-rows: auto auto; row-gap: 64px; }
+@media (max-width: 639px) and (min-height: 760px) { main > .hero--statement .hero__facts { display: grid; } }
+@media (max-width: 1023px) {
+  .nav:not(.is-open) .nav__actions { display: none; }
+  .nav:not(.is-open) .nav__actions + .nav__toggle { margin-left: auto; }
+  .nav__toggle { flex: none; }
+  #solutions { --h: 1; }
+  #solutions .grid { align-content: start; }
+  #reviews .wrap > .grid { flex: none; }
+  #security .security-image { max-width: 100%; }
+  footer.closing { --h: 1; }
+}
+@media (max-width: 639px) {
+  .nav__logo { font-size: 18px; }
+  #solutions { --hm: 1; }
+  #solutions .grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  #solutions .grid > .card { grid-column: auto; padding: 20px; }
+  #solutions .card h3 { font-size: 17px; }
+  #solutions .card p { font-size: 14px; line-height: 1.4; }
+  #security { --hm: 1; }
+  #security .security-image { height: 180px; }
+  #products .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 24px; }
+  #products { --hm: 1; }
+  #products .tiles > div { grid-template-columns: 48px 1fr; align-items: center; gap: 12px; padding: 8px 0; }
+  #products .ic-tile { --tile: 48px; }
+  #products .ic { max-width: 30px; max-height: 30px; }
+  #reviews { --hm: 1; }
+  #reviews .wrap > .grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  #reviews .wrap > .grid > .card { grid-column: auto; padding: 20px; }
+  #quote { --hm: 1; }
+  #quote .frame, #offer .frame { margin-top: 24px; }
+  #offer .frame { min-height: 280px; }
+  footer.closing { --hm: 1; }
+}
+
+/* Photographic illustrations keep the copy legible and sit beside, not behind, the text. */
+.hero--statement .hero__in { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: 1fr auto; gap: 32px 48px; align-items: center; }
+.hero--statement .hero__in > div:first-child { min-width: 0; }
+.hero--statement .hero__image { height: min(55vh, 530px); min-height: 300px; overflow: hidden; border-radius: 20px; background: #243346; }
+.hero--statement .hero__image img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.hero--statement .hero__facts { grid-column: 1 / -1; width: 100%; margin-top: 0; }
+#solutions { height: auto; min-height: 100svh; }
+#solutions .solutions-image { display: block; width: 100%; height: clamp(200px, 25vw, 340px); object-fit: cover; object-position: center 55%; border-radius: 20px; margin-bottom: 32px; }
+@media (max-width: 767px) {
+  main > .hero--statement { height: auto; min-height: 100svh; padding-bottom: 48px; }
+  .hero--statement .hero__in { display: flex; height: auto; gap: 32px; align-items: stretch; }
+  .hero--statement .hero__image { height: auto; min-height: 0; aspect-ratio: 16 / 10; }
+  main > .hero--statement .hero__facts { display: grid; margin-top: 0; }
+  #solutions .solutions-image { height: 200px; }
+}
+
+/* Content-led sections: a tall monitor should not stretch short content to a full screen. */
+main > section.section:not(.hero), footer.closing {
+  height: auto;
+  min-height: 0;
+  padding-block: clamp(64px, 6vw, 96px);
+}
+main > section.section:not(.hero) > .wrap, footer.closing > .wrap {
+  height: auto;
+  flex: none;
+}
+main > section#solutions { min-height: 0; }
+#solutions .grid, #reviews .wrap > .grid { flex: none; }
+#offer .frame { min-height: 0; }
+@media (min-width: 768px) {
+  main > .hero--statement { height: auto; min-height: 0; }
+  main > .hero--statement > .wrap, .hero--statement .hero__in { height: auto; }
+}
+@media (max-width: 639px) {
+  main > section.section:not(.hero), footer.closing { padding-block: 48px; }
+  main > .hero--statement { min-height: 0; padding-bottom: 48px; }
+  main > .section .section-head { margin-bottom: 24px; }
+  #quote .frame, #offer .frame { margin-top: 0; }
+  #reviews .wrap > .grid { grid-template-columns: minmax(0, 1fr); }
+  #reviews .wrap > .grid > .card { padding: 20px 24px; }
+  #reviews .card .person { margin-top: 16px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @media (hover: hover) {
+    #solutions .card, #reviews .card { transition: transform 200ms ease, box-shadow 200ms ease; }
+    #solutions .card:hover, #reviews .card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgb(38 37 30 / 9%); }
+  }
+}
+</style>
+<link rel="stylesheet" href="assets/pages.css">
+</head>
+<body class="inner-page">
+<header class="nav nav--centre">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <a class="nav__logo" href="index.html#top"><span class="mark" data-mark="arc" aria-hidden="true"></span>Sam Infosystems</a>
+    <nav class="nav__links" aria-label="Main">
+      <div class="nav__item">
+        <a class="nav__link" href="solutions.html" aria-current="page">Solutions <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <div class="menu-col span-3">
+              <p class="t-label">Cloud and operations</p>
+              <a href="solutions.html#cloud-solutions">Cloud Solutions<span>Cloud sized to your workload</span></a>
+              <a href="solutions.html#migration-services">Migration Services<span>Move data and apps with a plan</span></a>
+              <a href="solutions.html#managed-services">Managed Services<span>Monitoring, upkeep and support</span></a>
+            </div>
+            <div class="menu-col span-3">
+              <p class="t-label">Security and advice</p>
+              <a href="solutions.html#security-service-management">Security Service Management<span>Protection for your IT estate</span></a>
+              <a href="solutions.html#it-consultancy">IT Consultancy<span>Strategy, integration, cloud</span></a>
+              <a href="solutions.html#it-training">IT Training<span>Courses in cloud and security</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item">
+        <a class="nav__link" href="index.html#security">Security <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <div class="menu-col span-3">
+              <p class="t-label">Network</p>
+              <a href="index.html#security">VAPT<span>Weaknesses found and reported</span></a>
+              <a href="index.html#security">Cyber Security<span>Detection, monitoring, defence</span></a>
+              <a href="index.html#security">Firewall<span>Network traffic, monitored</span></a>
+            </div>
+            <div class="menu-col span-3">
+              <p class="t-label">Devices</p>
+              <a href="index.html#security">Endpoint Security<span>Desktops, laptops and servers</span></a>
+              <a href="index.html#security">Mobile Device Management<span>Tracking, access and encryption</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="index.html#products">Products</a></div>
+      <div class="nav__item"><a class="nav__link" href="about.html">About</a></div>
+      <div class="nav__item"><a class="nav__link" href="contact.html">Contact</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="contact.html#quote">Request a quote</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+<section class="page-intro"><div class="wrap page-intro__grid"><div><p class="page-eyebrow">What we do</p><h1>IT solutions for the way you work</h1><p class="page-lead">From cloud infrastructure to training your team, our services cover the technology your business relies on.</p><a class="btn btn--primary" href="contact.html#quote">Request a quote</a></div><img class="page-hero-image" src="assets/img/it-workspace.jpg" width="1376" height="768" alt=""></div></section>
+<section class="page-body"><div class="wrap solution-layout"><nav class="solution-nav" aria-label="Solutions on this page"><p class="page-eyebrow">Our solutions</p><a href="#cloud-solutions">Cloud Solutions<span aria-hidden="true">↗</span></a>
+<a href="#migration-services">Migration Services<span aria-hidden="true">↗</span></a>
+<a href="#managed-services">Managed Services<span aria-hidden="true">↗</span></a>
+<a href="#security-service-management">Security Service Management<span aria-hidden="true">↗</span></a>
+<a href="#it-consultancy">IT Consultancy<span aria-hidden="true">↗</span></a>
+<a href="#it-training">IT Training<span aria-hidden="true">↗</span></a></nav><div class="solution-list"><article class="solution-detail" id="cloud-solutions"><span class="solution-number">01</span><div><h2>Cloud Solutions</h2><p>Scalable, flexible cloud infrastructure tailored to your business, with integration and high availability for your applications and data.</p><a class="link" href="contact.html#quote">Discuss cloud solutions</a></div></article>
+<article class="solution-detail" id="migration-services"><span class="solution-number">02</span><div><h2>Migration Services</h2><p>Move your data and applications to the cloud or a new platform, with a secure transition designed to minimise disruption.</p><a class="link" href="contact.html#quote">Discuss migration services</a></div></article>
+<article class="solution-detail" id="managed-services"><span class="solution-number">03</span><div><h2>Managed Services</h2><p>Monitoring, maintenance and support for your IT infrastructure and operations, so your team can focus on its core work.</p><a class="link" href="contact.html#quote">Discuss managed services</a></div></article>
+<article class="solution-detail" id="security-service-management"><span class="solution-number">04</span><div><h2>Security Service Management</h2><p>Security measures that help protect your IT environment, data and systems from threats and vulnerabilities.</p><a class="link" href="contact.html#quote">Discuss security service management</a></div></article>
+<article class="solution-detail" id="it-consultancy"><span class="solution-number">05</span><div><h2>IT Consultancy</h2><p>Guidance on technology strategy, system integration, cloud adoption and infrastructure management to support efficiency, security and growth.</p><a class="link" href="contact.html#quote">Discuss it consultancy</a></div></article>
+<article class="solution-detail" id="it-training"><span class="solution-number">06</span><div><h2>IT Training</h2><p>Courses and workshops in cloud computing, cybersecurity and software development for individuals and teams.</p><a class="link" href="contact.html#quote">Discuss it training</a></div></article></div></div></section>
+</main>
+<footer class="footer closing footer--dark ground-inverse" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--type">
+      <div class="section-head">
+        <h2 id="close-h">Request a quote</h2>
+        <p class="t-small muted">Licensing, cloud or security: we reply with a price and a plan.</p>
+      </div>
+      <a class="btn btn--primary btn--xl" href="contact.html#quote">Request a quote<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+    </div>
+    <div class="closing__links">
+      <div class="grid footer-nav">
+        <div class="span-6 stack-4">
+          <a class="footer__mark" href="index.html#top">Sam Infosystems</a>
+          <p class="footer__lede">Software licensing, cloud and security in Mumbai since 2000.</p>
+        </div>
+        <div class="span-6 footer__col"><h3>Explore</h3><ul><li><a href="solutions.html">Solutions</a></li><li><a href="index.html#security">Security</a></li><li><a href="index.html#products">Products</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Sam Infosystems Pvt Ltd</span>
+        <details class="credits">
+          <summary>Trademarks, brand marks and type</summary>
+          <p>Microsoft, Azure, Amazon Web Services, Adobe, Tally, CorelDRAW, Sophos, Fortinet, AutoCAD and Google are trademarks of their respective owners. Brand marks from gilbarbara/logos and Simple Icons (CC0); the Tally, Sophos and HR Solutions marks are drawn by Sam Infosystems. Type: Host Grotesk (SIL Open Font License 1.1). Technology images are AI-generated illustrations, not photographs of our premises or staff.</p>
+        </details>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+</body>
+</html>
