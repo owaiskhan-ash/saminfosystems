@@ -1,0 +1,8 @@
+.agents/
+.claude/
+agent/
+.taste-skill/
+image-search/
+assets-src/
+shots/
+skills-lock.json
