@@ -1,0 +1,15 @@
+.product-filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 32px; }
+.product-filters[hidden], #products .tiles > [hidden] { display: none !important; }
+.product-filters button { border: 1px solid var(--line-strong); border-radius: 999px; padding: 9px 17px; min-height: 44px; background: transparent; color: var(--ink); font: inherit; font-size: 15px; cursor: pointer; }
+.product-filters button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.product-filters button:focus-visible, .solution-nav a:focus-visible { outline: 2px solid var(--action); outline-offset: 3px; }
+.solution-nav a[aria-current="location"] { color: var(--action); font-weight: 600; border-color: var(--action); }
+.solution-detail:target { border-color: var(--action); box-shadow: inset 3px 0 var(--action); }
+#solutions .card .service-more { display: inline-flex; margin-top: auto; padding-top: 20px; color: var(--action); font-size: 14px; font-weight: 600; }
+#solutions .card:focus-within { outline: 2px solid var(--action); outline-offset: 3px; }
+@media (prefers-reduced-motion: no-preference) {
+  .solution-detail, .product-filters button { transition: border-color 180ms ease, background-color 180ms ease, color 180ms ease; }
+  @media (hover: hover) { .solution-detail:hover { border-color: var(--action); } }
+}
+
+.enquiry-trap { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
