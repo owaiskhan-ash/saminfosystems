@@ -120,6 +120,27 @@ footer.closing > .wrap { height: auto; grid-template-rows: auto auto; row-gap: 6
   #solutions .solutions-image { height: 200px; }
 }
 
+/* Content-led sections: a tall monitor should not stretch short content to a full screen. */
+main > section.section:not(.hero), footer.closing {
+  height: auto;
+  min-height: 0;
+  padding-block: clamp(64px, 6vw, 96px);
+}
+main > section.section:not(.hero) > .wrap, footer.closing > .wrap {
+  height: auto;
+  flex: none;
+}
+main > section#solutions { min-height: 0; }
+#solutions .grid, #reviews .wrap > .grid { flex: none; }
+#offer .frame { min-height: 0; }
+@media (min-width: 768px) {
+  main > .hero--statement { height: auto; min-height: 0; }
+  main > .hero--statement > .wrap, .hero--statement .hero__in { height: auto; }
+}
+@media (max-width: 639px) {
+  main > section.section:not(.hero), footer.closing { padding-block: 64px; }
+}
+
 </style>
 </head>
 <body>
